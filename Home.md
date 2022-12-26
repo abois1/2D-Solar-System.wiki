@@ -1,4 +1,4 @@
-# Welcome to the 2D-Solar-System wiki!
+# Welcome to the 2D-Solar-System!
 
 ## Our Goals
 
